@@ -20,7 +20,7 @@ Spacing|String spacing|Equal Gap |[Equal Center], [Equal Gap]
 Position|Position|Parallel to fret zero |[Parallel to fret zero], [Perpendicular to Mid Line]
 Offset|Offset|0 mm|
 Depth|Depth into the fretboard|5 mm|
-StringDistanceProj|Distant from first to last String at average nut position|34.5 mm|
+StringDistanceProj|Distance from first to last String at average nut position|34.5 mm|
 
 ## Neck
 Parameter|Description|Example|Options
@@ -44,7 +44,7 @@ Parameter|Description|Example|Options
 ---|---|---|---
 Thickness|Board thickness|7 mm|
 StartRadius|Radius at nut|254.0 mm|
-EndRadius|Radius at end|355.6 mm|
+EndRadius|Radius at end|355.7 mm|
 StartMargin|Margin before nut|5 mm|
 EndMargin|Margion after last fret|5 mm|
 SideMargin|Side margin|3 mm|
