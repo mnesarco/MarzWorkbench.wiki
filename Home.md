@@ -7,6 +7,7 @@ Parameters
 ----------
 
 
+
 ## Scale
 Parameter|Description|Example|Options
 ---|---|---|---
@@ -17,8 +18,8 @@ Treble|Treble Scale|647.7|
 Parameter|Description|Example|Options
 ---|---|---|---
 Thickness|Thickness|5|
-Spacing|String spacing|NutSpacing.EQ_GAP|EQ_CENTER, EQ_GAP
-Position|Position|NutPosition.PARALLEL|PARALLEL, PERPENDICULAR
+Spacing|String spacing|Equal Gap|[Equal Center], [Equal Gap]
+Position|Position|Parallel to fret zero|[Parallel to fret zero], [Perpendicular to Mid Line]
 Offset|Offset|0|
 Depth|Depth into the fretboard|5|
 StringDistanceProj|Distant from first to last String at average nut position|34.5|
@@ -26,7 +27,7 @@ StringDistanceProj|Distant from first to last String at average nut position|34.
 ## Neck
 Parameter|Description|Example|Options
 ---|---|---|---
-Joint|Joint Type|NeckJoint.SETIN|BOLTED, SETIN, THROUHG
+Joint|Joint Type|Set In|[Bolt On], [Set In], [Through All]
 StartThickness|Thickness at nut position|15|
 EndThickness|Thickness at heel transition start position|15|
 JointFret|Number of fret where heel transition starts|16|
@@ -38,7 +39,7 @@ TenonOffset|Tenon Offset if Set In Neck|0|
 Profile|Neck profile|C Classic|C Classic, D Classic, V Classic, More by configuration...
 TransitionLength|Length of the heel transition|50|
 TransitionTension|Tension of the heel transition|35|
-TransitionFunction|Math function of the heel transition|TransitionFunction.CATENARY|CATENARY, QUADRATIC, QUADRATIC_CATENARY, CATENARY_QUADRATIC
+TransitionFunction|Math function of the heel transition|Catenary|[Catenary], [Quadratic], [Quadratic-Catenary], [Catenary-Quadratic]
 
 ## Fretboard
 Parameter|Description|Example|Options
@@ -97,7 +98,7 @@ Parameter|Description|Example|Options
 ---|---|---|---
 TangDepth|Fret slot depth|1.397|
 TangWidth|Fret slot width|0.508|
-CrownHeight|Crown Height|0.9905999999999999|
+CrownHeight|Crown Height|0.9906|
 CrownWidth|Crown Width|2.1336|
 
 ## Body
