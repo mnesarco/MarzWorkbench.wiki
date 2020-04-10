@@ -6,106 +6,105 @@ Documentation is work in progress too ;)
 Parameters
 ----------
 
+## Scale
+Parameter|Description|Example|Options
+---|---|---|---
+Scale_Bass|Bass Scale|647.7|
+Scale_Treble|Treble Scale|647.7|
 
-# Body
-Parameter|Description|Example
----|---|---
-BackThickness | Thickness of Back | 40.0 mm
-Length | Max Length of Body Blank | 550.0 mm
-NeckPocketDepth | Depth of Neck Pocket | 20.0 mm
-NeckPocketLength | Length of Neck Pocket | 55.0 mm
-TopThickness | Thickness of Top | 5.0 mm
-Width | Max Width of Body Blank | 350.0 mm
+## Nut
+Parameter|Description|Example|Options
+---|---|---|---
+Nut_Thickness|Thickness|5|
+Nut_Spacing|String spacing|NutSpacing.EQ_GAP|EQ_CENTER, EQ_GAP
+Nut_Position|Position|NutPosition.PARALLEL|PARALLEL, PERPENDICULAR
+Nut_Offset|Offset|0|
+Nut_Depth|Depth into the fretboard|5|
+Nut_StringDistanceProj|Distant from first to last String at average nut position|34.5|
 
-# Bridge
-Parameter|Description|Example
----|---|---
-BassCompensation | Compensation on bass scale | 0.0 mm
-Height | Height of the bridge from body's top to strings | 16.363 mm
-StringDistanceProj | String Distance at Bridge (Projected to vertical) | 63.0 mm
-TrebleCompensation | Compensation on treble scale | 0.0 mm
+## Neck
+Parameter|Description|Example|Options
+---|---|---|---
+Neck_Joint|Joint Type|NeckJoint.SETIN|BOLTED, SETIN, THROUHG
+Neck_StartThickness|Thickness at nut position|15|
+Neck_EndThickness|Thickness at heel transition start position|15|
+Neck_JointFret|Number of fret where heel transition starts|16|
+Neck_TopOffset|Offset beteen body top and fretboard bottom|2|
+Neck_Angle|Break angle|0|
+Neck_TenonThickness|Tenon Thickness if Set In Neck|0|
+Neck_TenonLength|Tenon Length if Set In Neck|0|
+Neck_TenonOffset|Tenon Offset if Set In Neck|0|
+Neck_Profile|Neck profile|C Classic|C Classic, D Classic, V Classic, More by configuration...
+Neck_TransitionLength|Length of the heel transition|50|
+Neck_TransitionTension|Tension of the heel transition|35|
+Neck_TransitionFunction|Math function of the heel transition|TransitionFunction.CATENARY|CATENARY, QUADRATIC, QUADRATIC_CATENARY, CATENARY_QUADRATIC
 
-# FretWire
-Parameter|Description|Example
----|---|---
-CrownHeight | Crown Height | 0.9999 mm
-CrownWidth | Crown Width | 2.1336 mm
-TangDepth | Fret slot depth | 1.397 mm
-TangWidth | Fret slot width | 0.508 mm
+## Fretboard
+Parameter|Description|Example|Options
+---|---|---|---
+Fretboard_Thickness|Board thickness|7|
+Fretboard_StartRadius|Radius at nut|254.0|
+Fretboard_EndRadius|Radius at end|355.6|
+Fretboard_StartMargin|Margin before nut|5|
+Fretboard_EndMargin|Margion after last fret|5|
+Fretboard_SideMargin|Side margin|3|
+Fretboard_FretNipping|Nipping distance|2|
+Fretboard_PerpendicularFret|Number of perpendicular fret|7|
+Fretboard_Frets|Number of frets|24|
 
-# Fretboard
-Parameter|Description|Example
----|---|---
-EndMargin | Margion after last fret | 5.0 mm
-EndRadius | Radius at end | 355.6 mm
-FretNipping | Nipping distance | 2.0 mm
-Frets | Number of frets | 24
-PerpendicularFret | Number of perpendicular fret | 7
-SideMargin | Side margin | 3.0 mm
-StartMargin | Margin before nut | 5.0 mm
-StartRadius | Radius at nut | 254.0 mm
-Thickness | Board thickness | 7.0 mm
+## Bridge
+Parameter|Description|Example|Options
+---|---|---|---
+Bridge_BassCompensation|Compensation on bass scale|0|
+Bridge_TrebleCompensation|Compensation on treble scale|0|
+Bridge_StringDistanceProj|String Distance at Bridge (Projected to vertical)|63|
+Bridge_Height|Height of the bridge from body's top to strings|16.363|
 
-# HeadStock
-Parameter|Description|Example
----|---|---
-Angle | Break Angle | 9.0 deg
-Depth | Max width | 5.0 mm
-Length | Max length | 220.0 mm
-Thickness | Thickness | 15.0 mm
-TransitionLength | Max width | 20.0 mm
-TransitionTension | Max width | 12.0 mm
-VoluteStart | Volute Start distance | 30.0 mm
-Width | Max width | 80.0 mm
+## HeadStock
+Parameter|Description|Example|Options
+---|---|---|---
+HeadStock_Width|Max width|80|
+HeadStock_Length|Max length|220|
+HeadStock_Thickness|Thickness|15|
+HeadStock_Depth|Max width|5|
+HeadStock_TransitionLength|Max width|20|
+HeadStock_TransitionTension|Max width|12|
+HeadStock_VoluteStart|Volute Start distance|30|
+HeadStock_Angle|Break Angle|9|
 
-# Neck
-Parameter|Description|Example
----|---|---
-Angle | Break angle | 0.0 deg
-EndThickness | Thickness at heel transition start position | 15.0 mm
-Joint | Joint Type | Set In
-JointFret | Number of fret where heel transition starts | 16
-Profile | Neck profile | C Classic
-StartThickness | Thickness at nut position | 15.0 mm
-TenonLength | Tenon Length if Set In Neck | 0.0 mm
-TenonOffset | Tenon Offset if Set In Neck | 0.0 mm
-TenonThickness | Tenon Thickness if Set In Neck | 0.0 mm
-TopOffset | Offset beteen body top and fretboard bottom | 2.0 mm
-TransitionFunction | Math function of the heel transition | Catenary
-TransitionLength | Length of the heel transition | 50.0 mm
-TransitionTension | Tension of the heel transition | 35.0 mm
+## TrussRod
+Parameter|Description|Example|Options
+---|---|---|---
+TrussRod_Length|Total Length of trussRod|430|
+TrussRod_Width|Channel width|6|
+TrussRod_Depth|Channel depth|9|
+TrussRod_HeadLength|Head length|20|
+TrussRod_HeadWidth|Head width|8|
+TrussRod_HeadDepth|Head depth|11|
+TrussRod_TailLength|Tail length|0|
+TrussRod_TailWidth|Tail width|0|
+TrussRod_TailDepth|Tail depth|0|
+TrussRod_End|Distance from neck start (nut)|0|
 
-# Nut
-Parameter|Description|Example
----|---|---
-Depth | Depth into the fretboard | 5.0 mm
-Offset | Offset | 0.0 mm
-Position | Position | Parallel to fret zero
-Spacing | String spacing | Equal Gap
-StringDistanceProj | Distant from first to last String at average nut position | 34.5 mm
-Thickness | Thickness | 5.0 mm
+## StringSet
+Parameter|Description|Example|Options
+---|---|---|---
+StringSet_Gauges|Gauges of the strings in INCHES|['0.010', '0.013', '0.017', '0.026', '0.036', '0.046']|
 
-# Scale
-Parameter|Description|Example
----|---|---
-Bass | Bass Scale | 647.7 mm
-Treble | Treble Scale | 647.7 mm
+## FretWire
+Parameter|Description|Example|Options
+---|---|---|---
+FretWire_TangDepth|Fret slot depth|1.397|
+FretWire_TangWidth|Fret slot width|0.508|
+FretWire_CrownHeight|Crown Height|0.9906|
+FretWire_CrownWidth|Crown Width|2.1336|
 
-# StringSet
-Parameter|Description|Example
----|---|---
-Gauges | Gauges of the strings in INCHES | ['0.010', '0.013', '0.017', '0.026', '0.036', '0.046']
-
-# TrussRod
-Parameter|Description|Example
----|---|---
-Depth | Channel depth | 9.0 mm
-End | Distance from neck start (nut) | 0.0 mm
-HeadDepth | Head depth | 11.0 mm
-HeadLength | Head length | 20.0 mm
-HeadWidth | Head width | 8.0 mm
-Length | Total Length of trussRod | 430.0 mm
-TailDepth | Tail depth | 0.0 mm
-TailLength | Tail length | 0.0 mm
-TailWidth | Tail width | 0.0 mm
-Width | Channel width | 6.0 mm
+## Body
+Parameter|Description|Example|Options
+---|---|---|---
+Body_TopThickness|Thickness of Top|5|
+Body_BackThickness|Thickness of Back|40|
+Body_Length|Max Length of Body Blank|550|
+Body_Width|Max Width of Body Blank|350|
+Body_NeckPocketDepth|Depth of Neck Pocket|20|
+Body_NeckPocketLength|Length of Neck Pocket|55|
