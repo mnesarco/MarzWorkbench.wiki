@@ -8,10 +8,10 @@ You can import custom shapes for Body and Headstock from SVG files. Each SVG Fil
 
 
 ### Headstock
-https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example_custom_headstock.svg
+[Download example file](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example_custom_headstock.svg)
 
 ### Body
-https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example_custom_body.svg
+[Download example file](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example_custom_body.svg)
 
 
 ## Shape
