@@ -2,6 +2,8 @@
 
 You can import custom shapes for Body and Headstock from SVG files. Each SVG File must contain at least a **contour** PATH and a **midline** PATH, and optionally any number of pocket paths.
 
+**Custom Shapes are only compatible with FC0.19+** This could be a problem for Windows users because Windows versions of Freecad 0.19 are very unstable at the moment.
+
 ## Example svg files
 
 ![Specs](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/wiki/custom-svg-headstock-doc.svg)
