@@ -2,7 +2,16 @@
 
 You can import custom shapes for Body and Headstock from SVG files. Each SVG File must contain at least a **contour** PATH and a **midline** PATH, and optionally any number of pocket paths.
 
-**Custom Shapes are only compatible with FC0.19+** This could be a problem for Windows users because Windows versions of Freecad 0.19 are very unstable at the moment.
+## Note about compatibility
+
+OS          |FC0.18.4+  |FC0.19.x
+------------|-----------|----------
+Windows 10  |**Works**  |N/A
+Linux       |Works*     |**Works**
+Mac         |Not tested |Not tested
+
+\* In some distributions, there is a compatibility problem between FreeCAD 0.18.x libs and system libs for xml parsing (xml.sax).
+FC0.19.x does not have the xml.sax problem.
 
 ## Example svg files
 
