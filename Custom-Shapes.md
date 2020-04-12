@@ -60,7 +60,7 @@ h4t_0_1000| Carve 10mm on body Top only
 
 ## Notes
 
-* This functionality requires version **0.0.8-alpha or higher.**
+* This functionality requires version **0.0.10-alpha or higher.**
 * The SVG file must be in real scale.
 * Headstock path must be oriented horizontally with midline interception at left.
 * Body path must be oriented horizontally with midline interception at right.
