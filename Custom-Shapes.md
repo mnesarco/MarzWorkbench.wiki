@@ -64,3 +64,28 @@ h4t_0_1000| Carve 10mm on body Top only
 * The SVG file must be in real scale.
 * Headstock path must be oriented horizontally with midline interception at left.
 * Body path must be oriented horizontally with midline interception at right.
+
+---
+
+# Fretboard Inlays
+
+Fretboard inlays are positioned a little different than other pockets because they change position based on scales. 
+The rules for inlay import are the following:
+
+Any path with id pattern: **f{fretnum}\_** will be carved into the fretboard at **fretnum** position. Note that the last character is an underscore and it is mandatory.
+
+Parameter|Type|Description|Examples
+---|---|---|---
+fretnum|int|it is the number of the fret where the inlay will be put.|3,5,7,9,12,15,17...
+
+### Examples
+
+ID |Description
+---|---
+f3_|Inlay for the 3th fret
+f5_|Inlay for the 5th fret
+f7_|Inlay for the 7th fret
+
+[Download example file](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example-fret-inlays.svg)
+
+![Inlays](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example-fret-inlays.svg)
