@@ -28,14 +28,15 @@ FC0.19.x does not have the xml.sax problem.
 ![Body](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/wiki/custom-svg-body-doc.svg)
 
 
-## Shape
+## Shapes
 
 ID|Description
 ---|---
-contour|Any path with id=countour will be used to cut the custom shape. It must be a closed path.
-midline|An open path that intercepts the contour path at exactly one point. The intersection point will be used to position the shape, it must coincide with the midle of the line where the neck connects with the headstock or the body.
+contour|Any path with **id=countour** will be used to cut the custom shape. It must be a closed path.
+midline|An open path with **id=midline** that intercepts the contour path at exactly one point. The intersection point will be used to position the shape, it must coincide with the midle of the line where the neck connects with the headstock or the body.
+transition|An open path with **id=transition** that intercepts the contour path at exactly two points. This reference will be used to create a transition between the nut and the headstock.
 
-## Holes and pockets
+## Holes and Pockets
 
 Any path with id pattern: **h{p}{num}\_{h1}\_{h2}** will be carved into the shape according to h1 and h2 depths:
 
@@ -60,7 +61,6 @@ h4t_0_1000| Carve 10mm on body Top only
 
 ## Notes
 
-* This functionality requires version **0.0.10-alpha or higher.**
 * The SVG file must be in real scale.
 * Headstock path must be oriented horizontally with midline interception at left.
 * Body path must be oriented horizontally with midline interception at right.
@@ -88,4 +88,4 @@ f7_|Inlay for the 7th fret
 
 [Download example file](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example-fret-inlays.svg)
 
-![Inlays](https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example-fret-inlays.svg)
+<img src="https://github.com/mnesarco/MarzWorkbench/raw/master/docs/examples/example-fret-inlays.svg" width="480" alt="Custom Inlays"/>
