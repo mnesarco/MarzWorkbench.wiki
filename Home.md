@@ -5,7 +5,6 @@ Documentation is work in progress too ;)
 
 Parameters
 ----------
-
 ## Scale
 Parameter|Description|Example|Options
 ---|---|---|---
@@ -17,8 +16,8 @@ Parameter|Description|Example|Options
 ---|---|---|---
 Thickness|Thickness|5 mm|
 Spacing|String spacing|Equal Gap |[Equal Center], [Equal Gap]
-Position|Position|Parallel to fret zero |[Parallel to fret zero], [Perpendicular to Mid Line]
-Offset|Offset|0 mm|
+Position|Nut align|Perpendicular to Mid Line |[Parallel to fret zero], [Perpendicular to Mid Line]
+Offset|Distance from fret 0 and Nut|0 mm|
 Depth|Depth into the fretboard|5 mm|
 StringDistanceProj|Distance from first to last String at average nut position|34.5 mm|
 
@@ -51,6 +50,7 @@ SideMargin|Side margin|3 mm|
 FretNipping|Nipping distance|2 mm|
 PerpendicularFret|Number of perpendicular fret|7 |
 Frets|Number of frets|24 |
+InlayDepth|Depth of inlay carvings|1 mm|
 
 ## Bridge
 Parameter|Description|Example|Options
@@ -63,14 +63,15 @@ Height|Height of the bridge from body's top to strings|16.363 mm|
 ## HeadStock
 Parameter|Description|Example|Options
 ---|---|---|---
-Width|Max width|80 mm|
-Length|Max length|220 mm|
+Width|Default Width if no custom contour is provided|100 mm|
+Length|Default Length if no custom contour is provided|220 mm|
 Thickness|Thickness|15 mm|
-Depth|Max width|5 mm|
-TransitionLength|Max width|20 mm|
-TransitionTension|Max width|12 mm|
-VoluteStart|Volute Start distance|30 mm|
+Depth|Depth (only apply if Flat)|5 mm|
 Angle|Break Angle|9 degrees|
+TransitionStiffness|Transition stiffness|0.5 |
+VoluteRadius|Volute radius. If zero then no volute|50 mm|
+VoluteOffset|Volute offset into the neck|10 mm|
+TopTransitionLength|Length of the transition between nut and top of the headstock in Flat headstocks. Ignored if angle is greater than zero|20 mm|
 
 ## TrussRod
 Parameter|Description|Example|Options
@@ -108,3 +109,10 @@ Length|Max Length of Body Blank|550 mm|
 Width|Max Width of Body Blank|350 mm|
 NeckPocketDepth|Depth of Neck Pocket|20 mm|
 NeckPocketLength|Length of Neck Pocket|55 mm|
+
+## AutoUpdate
+Parameter|Description|Example|Options
+---|---|---|---
+Fretboard|Toggle Fretboard autoupdate|True |
+Neck|Toggle Neck autoupdate|True |
+Body|Toggle Body autoupdate|True |
