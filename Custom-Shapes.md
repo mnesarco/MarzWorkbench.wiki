@@ -55,8 +55,8 @@ ID|Description
 ---|---
 h1_0_1000|Carve from top to 10mm depth
 h2_500_1000|Carve 10mm depth starting from 5mm
-h3b_0_1000| Carve 10mm on body Back only
-h4t_0_1000| Carve 10mm on body Top only
+hb3_0_1000| Carve 10mm on body Back only
+ht4_0_1000| Carve 10mm on body Top only
 
 
 ## Notes
