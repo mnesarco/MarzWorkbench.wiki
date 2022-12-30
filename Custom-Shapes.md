@@ -4,11 +4,11 @@ You can import custom shapes for Body and Headstock from SVG files. Each SVG Fil
 
 ## Note about compatibility
 
-OS          |FC0.18.4+  |FC0.19.x
-------------|-----------|----------
-Windows 10  |**Works**  |N/A
-Linux       |Works*     |**Works**
-Mac         |Not tested |Not tested
+OS          |FC0.18.4+  |FC0.19.x  |FC0.20.x
+------------|-----------|----------|---------
+Windows 10  |**Works**  |**Works** |**Works**       
+Linux       |Works*     |**Works** |**Works**
+Mac         |Not tested |Not tested|Not tested
 
 \* In some distributions, there is a compatibility problem between FreeCAD 0.18.x libs and system libs for xml parsing (xml.sax).
 FC0.19.x does not have the xml.sax problem.
