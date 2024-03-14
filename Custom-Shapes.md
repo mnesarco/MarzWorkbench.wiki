@@ -4,14 +4,12 @@ You can import custom shapes for Body and Headstock from SVG files. Each SVG Fil
 
 ## Note about compatibility
 
-OS          |FC0.18.4+  |FC0.19.x  |FC0.20.x  |FC0.21.x
-------------|-----------|----------|----------|----------
-Windows 10  |**Works**  |**Works** |**Works** |**Works**       
-Linux       |Works*     |**Works** |**Works** |**Works**       
-Mac         |Not tested |Not tested|Not tested|Not tested
+OS          |FC0.19.x  |FC0.20.x  |FC0.21.x
+------------|----------|----------|----------
+Windows 10  |**Works** |**Works** |**Works**       
+Linux       |**Works** |**Works** |**Works**       
+Mac         |Not tested|Not tested|Not tested
 
-\* In some distributions, there is a compatibility problem between FreeCAD 0.18.x libs and system libs for xml parsing (xml.sax).
-FC0.19.x does not have the xml.sax problem.
 
 ## Example svg files
 
@@ -33,8 +31,9 @@ FC0.19.x does not have the xml.sax problem.
 ID|Description
 ---|---
 contour|Any path with **id=countour** will be used to cut the custom shape. It must be a closed path.
-midline|An open path with **id=midline** that intercepts the contour path at exactly one point. The intersection point will be used to position the shape, it must coincide with the midle of the line where the neck connects with the headstock or the body.
+midline|An open path with **id=midline** that intercepts the contour path at exactly one point. The intersection point will be used to position the shape, it must coincide with the middle of the line where the neck connects with the headstock or the body.
 transition|An open path with **id=transition** that intercepts the contour path at exactly two points. This reference will be used to create a transition between the nut and the headstock.
+bridge|Any path with **id=bridge** will be used to set the neck in the right position. It must intersect the imaginary midline.
 
 ## Holes and Pockets
 
