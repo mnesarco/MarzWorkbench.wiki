@@ -4,11 +4,11 @@ You can import custom shapes for Body and Headstock from SVG files. Each SVG Fil
 
 ## Note about compatibility
 
-OS          |FC0.19.x  |FC0.20.x  |FC0.21.x
-------------|----------|----------|----------
-Windows 10  |**Works** |**Works** |**Works**       
-Linux       |**Works** |**Works** |**Works**       
-Mac         |Not tested|Not tested|Not tested
+OS          |FC0.19.x      |FC0.20.x      |FC0.21.x  | FC0.22.x 
+------------|--------------|--------------|----------|----------
+Windows 10  |Not supported |Not supported |**Works** |**Works**            
+Linux       |Not supported |Not supported |**Works** |**Works**              
+Mac         |Not supported |Not supported |**Works** |**Works**       
 
 
 ## Example svg files
